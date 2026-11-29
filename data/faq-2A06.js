@@ -1,8 +1,10 @@
 // ===== 2A06 さん担当の「質問と答え」=====
 // このファイルは 2A06 さんだけが変更します。
 // 質問を増やすときは、下の FAQ.push( ... ); のまとまりをまねて、この下に足していきます。
+// cat: には分野を書きます：life（くらし）／health（病院・健康）／disaster（防災）／transport（交通）／office（役所の手続き）／other（その他）
 
 FAQ.push({
+    cat: "life",
     keys: ["ごみ", "ゴミ", "garbage", "trash", "垃圾", "rác"],
     q: { ja: "ごみの出し方", easy: "ごみの だしかた", en: "How to put out garbage", zh: "怎样扔垃圾", vi: "Cách đổ rác" },
     a: {

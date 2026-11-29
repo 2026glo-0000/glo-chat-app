@@ -1,8 +1,10 @@
 // ===== 2C17 さん担当の「質問と答え」=====
 // このファイルは 2C17 さんだけが変更します。
 // 質問を増やすときは、下の FAQ.push( ... ); のまとまりをまねて、この下に足していきます。
+// cat: には分野を書きます：life（くらし）／health（病院・健康）／disaster（防災）／transport（交通）／office（役所の手続き）／other（その他）
 
 FAQ.push({
+    cat: "transport",
     keys: ["電車", "でんしゃ", "バス", "train", "bus", "电车", "公交", "tàu", "xe buýt"],
     q: { ja: "電車・バスの乗り方", easy: "でんしゃ・バスの のりかた", en: "How to ride trains and buses", zh: "怎样乘坐电车和公交车", vi: "Cách đi tàu và xe buýt" },
     a: {

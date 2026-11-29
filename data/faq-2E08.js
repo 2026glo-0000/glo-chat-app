@@ -1,8 +1,10 @@
 // ===== 2E08 さん担当の「質問と答え」=====
 // このファイルは 2E08 さんだけが変更します。
 // 質問を増やすときは、下の FAQ.push( ... ); のまとまりをまねて、この下に足していきます。
+// cat: には分野を書きます：life（くらし）／health（病院・健康）／disaster（防災）／transport（交通）／office（役所の手続き）／other（その他）
 
 FAQ.push({
+    cat: "disaster",
     keys: ["地震", "じしん", "earthquake", "地震时", "động đất"],
     q: { ja: "地震のときの行動", easy: "じしんの とき どうする", en: "What to do in an earthquake", zh: "地震时怎么办", vi: "Khi có động đất" },
     a: {

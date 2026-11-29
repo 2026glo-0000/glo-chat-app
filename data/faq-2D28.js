@@ -1,8 +1,10 @@
 // ===== 2D28 さん担当の「質問と答え」=====
 // このファイルは 2D28 さんだけが変更します。
 // 質問を増やすときは、下の FAQ.push( ... ); のまとまりをまねて、この下に足していきます。
+// cat: には分野を書きます：life（くらし）／health（病院・健康）／disaster（防災）／transport（交通）／office（役所の手続き）／other（その他）
 
 FAQ.push({
+    cat: "office",
     keys: ["引っ越し", "ひっこし", "住所", "move", "address", "搬家", "地址", "chuyển nhà", "địa chỉ"],
     q: { ja: "引っ越したときの届け出", easy: "ひっこした ときの てつづき", en: "When you move to a new address", zh: "搬家时要办的手续", vi: "Thủ tục khi chuyển nhà" },
     a: {
