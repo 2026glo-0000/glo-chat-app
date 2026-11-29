@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>くらしの相談チャット</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">くらしの相談チャット</h1>
+    <select id="lang" aria-label="Language">
+      <option value="ja">日本語</option>
+      <option value="easy">やさしい にほんご</option>
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+      <option value="vi">Tiếng Việt</option>
+    </select>
+  </header>
+
+  <main>
+    <div id="chat" aria-live="polite"></div>
+    <div id="faq"></div>
+    <form id="ask">
+      <input id="q" type="text" autocomplete="off">
+      <button id="send" type="submit">送信</button>
+    </form>
+  </main>
+
+  <footer id="note"></footer>
+  <!-- 質問と答え：1人1ファイル。人が増えたら1行足します -->
+  <script>const FAQ = [];</script>
+  <script src="data/faq-2A06.js"></script>
+  <script src="data/faq-2A26.js"></script>
+  <script src="data/faq-2E08.js"></script>
+  <script src="data/faq-2C17.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
